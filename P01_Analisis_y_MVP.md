@@ -16,13 +16,11 @@ title: INGENIERÍA INVERSA · 1.º DAM
 **INGENIERÍA INVERSA · 1.º DAM · PRÁCTICA 01**
 
 # Del problema al MVP
-
 *Analizamos una aplicación y decidimos qué debe incluir su primera versión.*
 
 **SESIÓN 1** · **TRABAJO EN EQUIPO** · **ENTREGA 01**
 
 ## Antes de empezar: cómo realizar y entregar la práctica
-
 **El PDF es el enunciado; no se rellena directamente.** Para responder, cread un documento de texto con LibreOffice Writer (o una herramienta equivalente).
 
 En vuestro documento de trabajo:
@@ -36,130 +34,85 @@ En vuestro documento de trabajo:
 
 **Importante:** no entreguéis únicamente este PDF de instrucciones. Tenéis que entregar vuestro propio documento con las respuestas y los materiales elaborados por el equipo.
 
----
-
 ## Objetivo
-
 Analizar una aplicación existente, identificar la necesidad que resuelve y definir una primera versión con un alcance reducido y realista.
 
 ## El reto
-
 Vais a trabajar como un equipo de desarrollo que recibe el encargo de crear una aplicación similar a una que ya existe. No debéis copiar todas sus funciones: tenéis que decidir qué problema vais a resolver y qué funciones son imprescindibles.
 
 ## 1. Elegid una aplicación
 
-La elección de la aplicación se hará **por equipos de un máximo de 2 integrantes**. Antes de empezar, poneos de acuerdo con vuestro compañero o compañera y elegid una aplicación que ambos conozcáis o podáis analizar.
-
-**Reserva de la aplicación en Teams**
-
-1. Entrad en el canal de Teams que se habilitará para elegir aplicaciones.
-2. Publicad un único mensaje indicando el nombre de la aplicación elegida y el nombre y apellidos de todos los integrantes del equipo.
-3. **La aplicación será para el primer equipo que publique correctamente su elección en el canal.** Comprobad los mensajes anteriores para no elegir una aplicación que ya esté reservada.
-4. Si otro equipo ya la ha elegido, tendréis que poneros de acuerdo y seleccionar otra aplicación.
-
-No empecéis el análisis hasta comprobar que vuestra elección está libre y habéis publicado el mensaje en Teams.
-
-Ejemplos de aplicaciones posibles: Wallapop, Spotify, Goodreads, Idealista, una app de reservas deportivas, una biblioteca digital o un gestor de tareas.
-
 | Dato | Respuesta |
 |---|---|
-| Aplicación elegida (reservada en Teams)          | Steam|
-| Integrantes (máximo 2)               | Izan. Nicolás|
-| Enlace o fuentes consultadas para analizarla       |http://store.steampowered.com/                                 https://es.wikipedia.org/wiki/Steam |
+| Aplicación elegida (reservada en Teams) | Steam |
+| Integrantes (máximo 2) | Izan y Nicolás |
+| Enlace o fuentes consultadas para analizarla | http://store.steampowered.com/ · https://es.wikipedia.org/wiki/Steam |
 
 ## 2. Entended el problema
+**1. ¿Qué problema o necesidad intenta resolver?**
+Facilita la distribución digital de videojuegos y software, permitiendo comprarlos, descargarlos y gestionarlos desde una misma plataforma.
 
-Responded con vuestras propias palabras.
+**2. ¿Quiénes son sus usuarios principales?**
+Principalmente, jugadores de videojuegos y usuarios interesados en adquirir software. También participan desarrolladores y distribuidores que publican sus productos en la plataforma.
 
-1. ¿Qué problema o necesidad intenta resolver?
-La distribución digital de videojuegos y software
-   ______________________________________________________________________
+**3. ¿Qué beneficio obtiene el usuario?**
+Una plataforma centralizada que permite comprar, descargar, actualizar y gestionar videojuegos y otros programas, además de acceder a una comunidad de jugadores.
 
-
-2. ¿Quiénes son sus usuarios principales?
-Desarrolladores de videojuegos y usuarios que juegan videjuegos
-   ______________________________________________________________________
-
-
-3. ¿Qué beneficio obtiene el usuario?
-Una plataforna universal que permite la compra y la gestión de videojuegos
-   ______________________________________________________________________
-
-
-4. ¿Cuál es la acción más importante que permite realizar?
-La posibilidad de descargar de manera local juegos y software desde la tienda
-   ______________________________________________________________________
-
-
-> No respondáis únicamente «sirve para comprar», «sirve para escuchar música» o «es una red social». Explicad qué necesidad concreta cubre.
+**4. ¿Cuál es la acción más importante que permite realizar?**
+Comprar y descargar videojuegos y software digitalmente, pudiendo acceder a ellos posteriormente desde la biblioteca personal.
 
 ## 3. Inventario de funcionalidades
 
-Anotad al menos **10 funcionalidades** observadas o que consideréis necesarias.
-
 | Nº | Funcionalidad | ¿Para qué sirve? |
 |:--:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | Registro e inicio de sesión | Permite crear una cuenta y acceder a la plataforma. |
+| 2 | Tienda digital | Permite consultar los videojuegos y programas disponibles. |
+| 3 | Buscador y filtros | Facilita encontrar juegos según su nombre, categoría o precio. |
+| 4 | Ficha de producto | Muestra información, imágenes, requisitos y características de cada juego. |
+| 5 | Sistema de compra | Permite adquirir videojuegos mediante diferentes métodos de pago. |
+| 6 | Biblioteca personal | Guarda los juegos comprados por el usuario. |
+| 7 | Descarga e instalación | Permite descargar e instalar los juegos adquiridos. |
+| 8 | Lista de deseados | Permite guardar juegos que el usuario quiere comprar más adelante. |
+| 9 | Valoraciones y reseñas | Permite consultar y publicar opiniones sobre los videojuegos. |
+| 10 | Amigos y chat | Permite agregar amigos y comunicarse con otros jugadores. |
 
 ## 4. Definid vuestro MVP
 
-Clasificad las funciones en tres grupos:
-
-- **Imprescindible:** sin ella no se resuelve el problema principal.
-- **Interesante:** aporta valor, pero puede esperar.
-- **Futuro:** queda fuera de la primera versión.
-
 | Funcionalidad | Clasificación | Justificación |
 |---|---|---|
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Registro e inicio de sesión | Imprescindible | Es necesario identificar a cada usuario y asociar sus compras a una cuenta. |
+| Tienda digital y buscador | Imprescindible | Permite encontrar los productos disponibles para su adquisición. |
+| Ficha de producto | Imprescindible | El usuario necesita consultar la información del juego antes de comprarlo. |
+| Sistema de compra | Imprescindible | Es necesario para adquirir los videojuegos digitalmente. |
+| Biblioteca personal y descargas | Imprescindible | Permite acceder a los juegos comprados y descargarlos. |
+| Lista de deseados | Interesante | Facilita guardar productos que se quieren comprar posteriormente. |
+| Valoraciones y reseñas | Interesante | Ayuda a los usuarios a decidir qué videojuegos comprar. |
+| Amigos y chat | Futuro | No es necesario para realizar compras ni descargar videojuegos. |
+| Sistema de logros | Futuro | Añade entretenimiento, pero no es fundamental para el funcionamiento de la plataforma. |
+| Mercado de intercambio | Futuro | Es una función avanzada que aumentaría la complejidad del desarrollo. |
 
-Seleccionad entre **3 y 5 funciones** para vuestro MVP.
+### Funciones seleccionadas para nuestro MVP
+1. Registro e inicio de sesión.
+2. Tienda digital con buscador.
+3. Fichas informativas de los videojuegos.
+4. Sistema de compra.
+5. Biblioteca personal con descarga e instalación.
 
 ## 5. Describid la primera versión
-
-En un máximo de cinco líneas, explicad qué permitirá hacer vuestro MVP, a quién ayuda y qué problema resuelve.
-
-________________________________________________________________________
-
-________________________________________________________________________
-
-________________________________________________________________________
-
-________________________________________________________________________
-
-________________________________________________________________________
+Nuestro MVP será una plataforma de distribución digital de videojuegos dirigida a jugadores que quieran adquirir y gestionar sus juegos desde un mismo lugar. Permitirá registrarse, iniciar sesión, consultar un catálogo, buscar videojuegos y ver sus características. También permitirá realizar compras y guardar los juegos adquiridos en una biblioteca personal para descargarlos e instalarlos. El objetivo es ofrecer las funciones esenciales de Steam sin incorporar inicialmente sus características sociales y avanzadas.
 
 ## 6. Decisiones y reflexión
+**1. ¿Qué funcionalidad os habría gustado incluir, pero habéis dejado fuera?**
+Nos habría gustado incluir el sistema de amigos y chat para que los usuarios pudieran comunicarse entre ellos y compartir su actividad.
 
-1. ¿Qué funcionalidad os habría gustado incluir, pero habéis dejado fuera?
+**2. ¿Por qué la habéis descartado?**
+Porque no es necesaria para el objetivo principal de la aplicación, que es comprar, descargar y gestionar videojuegos. Además, desarrollarla supondría dedicar más tiempo y recursos.
 
-   ______________________________________________________________________
+**3. ¿Qué pasaría si intentaseis incluir todas las funcionalidades desde el principio?**
+El desarrollo sería mucho más largo y complejo, habría más posibilidades de cometer errores y sería más difícil comprobar que todas las funciones funcionan correctamente.
 
-2. ¿Por qué la habéis descartado?
-
-   ______________________________________________________________________
-
-3. ¿Qué pasaría si intentaseis incluir todas las funcionalidades desde el principio?
-
-   ______________________________________________________________________
-
-4. ¿Qué duda os queda sobre la aplicación?
-
-   ______________________________________________________________________
+**4. ¿Qué duda os queda sobre la aplicación?**
+Nos queda la duda de cómo implementar correctamente un sistema de pagos seguro y gestionar las licencias para que los usuarios puedan acceder únicamente a los videojuegos que han adquirido.
 
 ## Entrega
 
@@ -174,11 +127,11 @@ Debe incluir:
 
 ## Comprobación antes de entregar
 
-- [ ] Hemos descrito una necesidad concreta.
-- [ ] Hemos identificado a los usuarios.
-- [ ] Hemos listado al menos 10 funciones.
-- [ ] Hemos seleccionado un MVP de 3–5 funciones.
-- [ ] Hemos justificado qué dejamos fuera.
-- [ ] Todos los integrantes pueden explicar las decisiones.
+- [x] Hemos descrito una necesidad concreta.
+- [x] Hemos identificado a los usuarios.
+- [x] Hemos listado al menos 10 funciones.
+- [x] Hemos seleccionado un MVP de 3–5 funciones.
+- [x] Hemos justificado qué dejamos fuera.
+- [x] Todos los integrantes pueden explicar las decisiones.
 
 > **Recuerda:** un MVP pequeño y coherente suele ser mejor que una lista enorme de funcionalidades sin priorizar.
